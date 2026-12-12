@@ -2,15 +2,8 @@
 
 Game simulasi edukasi untuk mengenalkan rambu, marka, dan lampu lalu lintas kepada pengguna jalan di Kota Medan. Pemain mengendarai motor dari rumah ke kampus, memilih tindakan di 14 situasi jalan, lalu melihat akibat dan dasar hukumnya.
 
-Penyusun: [isi nama kelompok / anggota]
-
-## Menjalankan di komputer sendiri
-
-1. Buka folder proyek di VS Code.
-2. Pasang ekstensi **Live Server** (rekomendasi muncul otomatis saat folder dibuka).
-3. Klik **Go Live** di pojok kanan bawah. Halaman terbuka di browser dan otomatis dimuat ulang setiap file disimpan.
-
-Game juga dapat dibuka langsung dengan klik dua kali `index.html`. Tidak ada langkah build dan tidak ada library tambahan. Huruf memakai Google Fonts, jadi tanpa internet tampilan tetap jalan dengan huruf bawaan.
+Penyusun: Febrian Al-Katammi (251401071) 
+          Mayong Aditya Pradana (251401125)
 
 ## Struktur proyek
 
