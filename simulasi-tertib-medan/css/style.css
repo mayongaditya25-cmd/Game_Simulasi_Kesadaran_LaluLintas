@@ -1,0 +1,226 @@
+/* style.css — tata letak dan komponen: kartu, tombol, papan skor, peta rute */
+
+html {
+  scroll-padding-top: env(safe-area-inset-top, 0px);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--fg);
+  font:
+    16px/1.55 Barlow,
+    system-ui,
+    sans-serif;
+}
+
+main {
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 16px 16px 40px;
+}
+
+h1,
+h2 {
+  font-family: "Barlow Condensed", "Arial Narrow", sans-serif;
+  margin: 0;
+  line-height: 1.1;
+}
+
+.plate {
+  background: var(--sign);
+  color: #fff;
+  border: 3px solid #fff;
+  outline: 3px solid var(--sign);
+  border-radius: 10px;
+  padding: 12px 18px;
+  margin: 6px 3px 16px;
+}
+
+.plate h1 {
+  font-size: 30px;
+  font-weight: 700;
+}
+
+.plate p {
+  margin: 4px 0 0;
+  opacity: 0.92;
+  font-size: 15px;
+}
+
+.hud {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  font-size: 14px;
+  color: var(--mut);
+  margin-bottom: 10px;
+}
+
+.hud b {
+  color: var(--fg);
+}
+
+.meter {
+  flex: 1;
+  height: 8px;
+  background: var(--line);
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.meter i {
+  display: block;
+  height: 100%;
+  width: 0;
+  background: var(--bad);
+  transition: width 0.6s;
+}
+
+.card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 12px;
+}
+
+svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  border: 1px solid var(--line);
+  max-height: 300px;
+}
+
+h2 {
+  font-size: 24px;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.btn {
+  display: block;
+  width: 100%;
+  text-align: left;
+  font: inherit;
+  font-weight: 500;
+  padding: 13px 14px;
+  margin-top: 8px;
+  background: var(--card);
+  color: var(--fg);
+  border: 2px solid var(--line);
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.btn:hover {
+  border-color: var(--fg);
+}
+
+.btn:focus-visible,
+.go:focus-visible {
+  outline: 3px solid var(--yel);
+  outline-offset: 2px;
+}
+
+.go {
+  font: inherit;
+  font-weight: 600;
+  padding: 12px 22px;
+  background: var(--btn);
+  color: var(--btnfg);
+  border: 0;
+  border-radius: 10px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.tag {
+  display: inline-block;
+  font-weight: 600;
+  padding: 2px 10px;
+  border-radius: 99px;
+  font-size: 14px;
+  margin-bottom: 8px;
+}
+
+.t-ok {
+  background: var(--ok);
+  color: #fff;
+}
+
+.t-bad {
+  background: var(--bad);
+  color: #fff;
+}
+
+dl {
+  margin: 10px 0 0;
+}
+
+dt {
+  font-weight: 600;
+  margin-top: 8px;
+}
+
+dd {
+  margin: 2px 0 0;
+  color: var(--mut);
+}
+
+.rank {
+  font-family: "Barlow Condensed", sans-serif;
+  font-size: 42px;
+  font-weight: 700;
+  line-height: 1;
+}
+
+ul {
+  padding-left: 20px;
+  margin: 6px 0;
+}
+
+small {
+  color: var(--mut);
+}
+
+.route {
+  display: flex;
+  gap: 4px;
+  margin-bottom: 8px;
+}
+
+.d {
+  flex: 1;
+  height: 6px;
+  border-radius: 3px;
+  background: var(--line);
+}
+
+.d.ok {
+  background: var(--ok);
+}
+
+.d.bad {
+  background: var(--bad);
+}
+
+.d.now {
+  background: var(--fg);
+}
+
+.snd {
+  font: inherit;
+  border: 1px solid var(--line);
+  background: var(--card);
+  color: var(--fg);
+  border-radius: 8px;
+  padding: 2px 8px;
+  cursor: pointer;
+}

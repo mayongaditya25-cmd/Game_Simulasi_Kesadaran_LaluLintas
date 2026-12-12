@@ -1,0 +1,137 @@
+/* animations.css — animasi dan efek: getar layar, benturan, percikan, asap, klakson */
+
+@keyframes shake {
+  25% {
+    transform: translateX(-5px);
+  }
+  75% {
+    transform: translateX(5px);
+  }
+}
+
+@keyframes pop {
+  from {
+    transform: scale(0);
+  }
+  60% {
+    transform: scale(1.25);
+  }
+  to {
+    transform: scale(1);
+  }
+}
+
+@keyframes blink {
+  50% {
+    opacity: 0.2;
+  }
+}
+
+.shake {
+  animation: shake 0.3s 2;
+}
+
+.skid {
+  stroke-dashoffset: 1;
+  animation: draw 0.9s forwards;
+}
+
+@keyframes draw {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+.flash {
+  pointer-events: none;
+  opacity: 0;
+  animation: fl 0.6s;
+}
+
+@keyframes fl {
+  0% {
+    opacity: 0.4;
+  }
+  to {
+    opacity: 0;
+  }
+}
+
+.ring,
+.sm {
+  transform-box: fill-box;
+  transform-origin: center;
+}
+
+.ring {
+  animation: ring 0.5s ease-out forwards;
+}
+
+@keyframes ring {
+  from {
+    transform: scale(1);
+    opacity: 0.9;
+  }
+  to {
+    transform: scale(9);
+    opacity: 0;
+  }
+}
+
+.sp {
+  animation: sp 0.7s ease-out forwards;
+}
+
+@keyframes sp {
+  to {
+    transform: translate(var(--dx), var(--dy));
+    opacity: 0;
+  }
+}
+
+.sm {
+  opacity: 0;
+  animation: sm 1.6s ease-out forwards;
+}
+
+@keyframes sm {
+  0% {
+    opacity: 0.6;
+    transform: translateY(0) scale(0.6);
+  }
+  to {
+    opacity: 0;
+    transform: translateY(-28px) scale(2.2);
+  }
+}
+
+.cm {
+  font:
+    700 20px "Barlow Condensed",
+    Impact,
+    sans-serif;
+  text-anchor: middle;
+  stroke: #fff;
+  stroke-width: 3px;
+  paint-order: stroke;
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: pop 0.5s ease-out;
+}
+
+.pop {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: pop 0.45s ease-out;
+}
+
+.bl {
+  animation: blink 0.5s infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+    animation: none !important;
+  }
+}

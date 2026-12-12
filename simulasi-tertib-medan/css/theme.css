@@ -1,0 +1,52 @@
+/* theme.css — warna dan mode terang/gelap (variabel CSS) */
+
+:root {
+  --bg: #eceef0;
+  --fg: #17191c;
+  --mut: #5d636b;
+  --card: #fff;
+  --line: #d3d7dc;
+  --sign: #0b6b43;
+  --yel: #f2c200;
+  --ok: #17703d;
+  --bad: #b3261e;
+  --road: #4a4d52;
+  --grass: #cfe0c6;
+  --btn: #17191c;
+  --btnfg: #fff;
+  box-sizing: border-box;
+  padding-top: env(safe-area-inset-top, 0px);
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #141517;
+    --fg: #eceef0;
+    --mut: #9aa1aa;
+    --card: #1e2023;
+    --line: #33363b;
+    --sign: #0e8a57;
+    --ok: #5ec98a;
+    --bad: #f2766d;
+    --road: #383b3f;
+    --grass: #24352a;
+    --btn: #eceef0;
+    --btnfg: #141517;
+  }
+}
+
+:root[data-theme="dark"] {
+  --bg: #141517;
+  --fg: #eceef0;
+  --mut: #9aa1aa;
+  --card: #1e2023;
+  --line: #33363b;
+  --sign: #0e8a57;
+  --ok: #5ec98a;
+  --bad: #f2766d;
+  --road: #383b3f;
+  --grass: #24352a;
+  --btn: #eceef0;
+  --btnfg: #141517;
+}
